@@ -1,0 +1,40 @@
+/* Terradactyl-inspired Design System Tokens */
+:root {
+  /* Core Surfaces & Ink */
+  --bg-primary: #111111;
+  --bg-elevated: #1c1c1c;
+  --bg-surface: #212121;
+  --bg-card: #171717;
+  --bg-light: #f6f6f6;
+
+  --text-primary: #f6f6f6;
+  --text-secondary: #a1a1a1;
+  --text-muted: #7f7f7f;
+  --text-dark: #111111;
+
+  /* Signature Terradactyl Accent */
+  --accent-mint: #c9ffc5;
+  --accent-mint-dim: rgba(201, 255, 197, 0.12);
+  --accent-mint-border: rgba(201, 255, 197, 0.35);
+
+  /* Hairlines & Borders */
+  --border-subtle: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1360px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+  --section-pad-y: clamp(4.5rem, 9vw, 8.5rem);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.32, 1);
+  --scrollbar-width: 8px;
+}
